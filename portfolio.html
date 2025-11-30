@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - My Work</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="assets/Logo.svg" alt="Logo" class="logo-image">
+                </a>
+            </div>
+            
+            <!-- Navigation Links -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">About me</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="portfolio.html" class="nav-link">Portfolio</a>
+                </li>
+            </ul>
+            
+            <!-- CTA Button -->
+            <div class="nav-cta">
+                <a href="index.html#contact" class="cta-button">Work With Me</a>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Portfolio Section -->
+    <section class="portfolio-page">
+        <div class="portfolio-page-container">
+            <div class="portfolio-page-header">
+                <h1 class="portfolio-page-title">Portfolio</h1>
+                <p class="portfolio-page-subtitle">
+                    A collection of websites, landing pages, and email systems I've built for clients.
+                </p>
+            </div>
+            
+            <!-- Filter Section -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="website">Website</button>
+                <button class="filter-btn" data-filter="email">Email</button>
+            </div>
+            
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Project 1 - Website (Funnel Build) -->
+                <div class="portfolio-item" data-category="website">
+                    <a href="project-ecommerce-funnel.html" class="portfolio-link">
+                        <div class="portfolio-image">
+                            <img src="assets/portfolio assets/Email Design and Web Design/Email Design.png" alt="Funnel Build - Website + Email" class="portfolio-image-img">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-item-title">Funnel Build - Website + Email</h3>
+                            <p class="portfolio-item-description">
+                                Designed and developed a complete conversion-focused system, including a high-performing website and a fully optimized email flow. The project focused on improving user experience, building trust, and driving consistent revenue through strategic design and automation.
+                            </p>
+                            <div class="portfolio-tags">
+                                <span class="portfolio-tag">Web design</span>
+                                <span class="portfolio-tag">Email automation</span>
+                                <span class="portfolio-tag">Conversion optimization</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Project 1 - Email (Funnel Build - Duplicate for Email filter) -->
+                <div class="portfolio-item" data-category="email" data-hide-in-all="true">
+                    <a href="project-ecommerce-funnel.html" class="portfolio-link">
+                        <div class="portfolio-image">
+                            <img src="assets/portfolio assets/Email Design + Web Design/Email Design.png" alt="Funnel Build - Website + Email" class="portfolio-image-img">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-item-title">Funnel Build - Website + Email</h3>
+                            <p class="portfolio-item-description">
+                                Designed and developed a complete conversion-focused system, including a high-performing website and a fully optimized email flow. The project focused on improving user experience, building trust, and driving consistent revenue through strategic design and automation.
+                            </p>
+                            <div class="portfolio-tags">
+                                <span class="portfolio-tag">Web design</span>
+                                <span class="portfolio-tag">Email automation</span>
+                                <span class="portfolio-tag">Conversion optimization</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Project 2 - Website -->
+                <div class="portfolio-item" data-category="website">
+                    <a href="project-service-business.html" class="portfolio-link">
+                        <div class="portfolio-image">
+                            <img src="assets/portfolio assets/Service Business Site/aivitra.png" alt="Conversion-Focused Service Website" class="portfolio-image-img">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-item-title">Conversion-Focused Service Website</h3>
+                            <p class="portfolio-item-description">
+                                Designed a clean, modern website for a service-based business with a strong focus on clarity, trust, and conversions. The layout guides visitors toward booking a call or submitting a request, resulting in higher-quality leads and a smoother user experience.
+                            </p>
+                            <div class="portfolio-tags">
+                                <span class="portfolio-tag">Web design</span>
+                                <span class="portfolio-tag">UX optimization</span>
+                                <span class="portfolio-tag">Lead generation</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Project 3 - Email -->
+                <div class="portfolio-item" data-category="email">
+                    <a href="project-retention-campaign.html" class="portfolio-link">
+                        <div class="portfolio-image">
+                            <img src="assets/portfolio assets/Welcome Flow/welcomeemail.png" alt="Welcome Email Flow" class="portfolio-image-img">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-item-title">Welcome Email Flow</h3>
+                            <p class="portfolio-item-description">
+                                Designed a clean, high-converting welcome email flow in Figma, focused on building trust, boosting first-time engagement, and guiding new subscribers toward their first purchase.
+                            </p>
+                            <div class="portfolio-tags">
+                                <span class="portfolio-tag">Email design (Figma)</span>
+                                <span class="portfolio-tag">Welcome flow strategy</span>
+                                <span class="portfolio-tag">UX copywriting</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Project 4 - Website -->
+                <div class="portfolio-item" data-category="website">
+                    <a href="project-saas-platform.html" class="portfolio-link">
+                        <div class="portfolio-image">
+                            <img src="assets/portfolio assets/Animal site/site.png" alt="SaaS Platform Redesign" class="portfolio-image-img">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-item-title">Veterinary Clinic Website - Modern Redesign</h3>
+                            <p class="portfolio-item-description">
+A full modern redesign of a local veterinary clinic’s website, built to improve clarity, usability, and trust.
+Focused on clean navigation, easy access to essential info (hours, services, emergency), and a warm, community-driven brand vibe that matches their identity.
+Optimized for mobile, fast loading, and structured around a direct, human-centered user experience.</p>
+                            <div class="portfolio-tags">
+                                <span class="portfolio-tag">Web design</span>
+                                <span class="portfolio-tag">Dashboard</span>
+                                <span class="portfolio-tag">User experience</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Project 5 - Email -->
+                <div class="portfolio-item" data-category="email">
+                    <a href="project-welcome-sequence.html" class="portfolio-link">
+                        <div class="portfolio-image">
+                            <img src="assets/portfolio assets/Welcome Flow/Email Design.png" alt="Welcome Email Sequence" class="portfolio-image-img">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-item-title">High-Converting Welcome Sequence</h3>
+                            <p class="portfolio-item-description">
+Designed a complete welcome email sequence focused on building trust, educating new subscribers, and driving early engagement. Each email was crafted with clear messaging, strategic CTAs, and a clean, conversion-focused layout designed in Figma.</p>
+                            <div class="portfolio-tags">
+                                <span class="portfolio-tag">Email automation</span>
+                                <span class="portfolio-tag">Figma</span>
+                                <span class="portfolio-tag">Klaviyo</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Project 6 - Website -->
+                <div class="portfolio-item" data-category="website">
+                    <a href="project-landing-page.html" class="portfolio-link">
+                        <div class="portfolio-image">
+                            <img src="assets/portfolio assets/Banda Website/BandaWebsite.png" alt="Shopify E-commerce Website Design" class="portfolio-image-img">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-item-title">Shopify E-commerce Website Design</h3>
+                            <p class="portfolio-item-description">
+Designed and built a clean, modern Shopify store optimized for conversions, product clarity, and a seamless shopping experience. The layout focuses on trust, simplicity, and guiding users smoothly from product discovery to checkout.</p>
+                            <div class="portfolio-tags">
+                                <span class="portfolio-tag">Shopify design</span>
+                                <span class="portfolio-tag">E-commerce UX</span>
+                                <span class="portfolio-tag">Conversion optimization</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+    <script src="portfolio-filter.js"></script>
+</body>
+</html>
+

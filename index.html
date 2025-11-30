@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="assets/Logo.svg" alt="Logo" class="logo-image">
+                </a>
+            </div>
+            
+            <!-- Navigation Links -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About me</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="portfolio.html" class="nav-link">Portfolio</a>
+                </li>
+            </ul>
+            
+            <!-- CTA Button -->
+            <div class="nav-cta">
+                <a href="#contact" class="cta-button">Work With Me</a>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <!-- Left Column: Text Content -->
+            <div class="hero-left">
+                <h1 class="hero-headline">
+                    I build revenue-optimized websites and email systems that help your business grow
+                </h1>
+                <p class="hero-description">
+                    I help brands, experts, and service businesses scale with high-converting website design, automated email systems, and performance-driven marketing frameworks. Specialized in Klaviyo, Web Design, Automations and Growth Strategy.
+                </p>
+                <div class="hero-buttons">
+                    <a href="portfolio.html" class="btn-primary">View Portfolio</a>
+                    <a href="#contact" class="btn-outline">Work With Me</a>
+                </div>
+            </div>
+            
+            <!-- Right Column: Image & Info -->
+            <div class="hero-right">
+                <div class="hero-carousel">
+                    <!-- Slide 1 -->
+                    <div class="hero-slide active">
+                        <div class="hero-image">
+                            <img src="assets/portfolio assets/Welcome Flow/welcomeemail.png" alt="Welcome Email Design" class="hero-image-img">
+                        </div>
+                        <div class="built-with">
+                            <span class="built-with-label">Welcome Email Design</span>
+                            <span class="built-with-tech">Klaviyo, Figma</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="hero-slide">
+                        <div class="hero-image">
+                            <img src="assets/portfolio assets/Shopify Website/Shopify Website.png" alt="Shopify Website" class="hero-image-img">
+                        </div>
+                        <div class="built-with">
+                            <span class="built-with-label">Shopify Store</span>
+                            <span class="built-with-tech">Web Design, HTML, Shopify</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="hero-slide">
+                        <div class="hero-image">
+                            <img src="assets/portfolio assets/Email Design and Web Design/Email Design.png" alt="Email Design" class="hero-image-img">
+                        </div>
+                        <div class="built-with">
+                            <span class="built-with-label">Email Design + Web Design</span>
+                            <span class="built-with-tech">Figma, Klaviyo, Shopify</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-carousel-controls">
+                    <div class="carousel-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <div class="carousel-arrows">
+                        <button class="arrow-btn prev-arrow" aria-label="Previous">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <button class="arrow-btn next-arrow" aria-label="Next">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="services-container">
+            <div class="services-header">
+                <h2 class="services-title">My services</h2>
+                <p class="services-subtitle">
+                    Everything I build has one goal: help your business grow and convert more clients.
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 5L35 12.5V27.5L20 35L5 27.5V12.5L20 5Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M20 5V20M20 20L35 12.5M20 20L5 12.5M20 20V35M35 12.5V27.5L20 35M5 12.5V27.5L20 35" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Email systems and automations</h3>
+                    <p class="service-description">
+                        I build automated email systems that nurture leads, convert prospects, and bring clients back on autopilot. Including welcome sequences, nurture flows, follow-up flows, booking automations, segmentation, and deliverability optimization.
+                    </p>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 5L35 12.5V27.5L20 35L5 27.5V12.5L20 5Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M20 5V20M20 20L35 12.5M20 20L5 12.5M20 20V35M35 12.5V27.5L20 35M5 12.5V27.5L20 35" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Email Design (Brand-Aligned & Conversion-Driven)</h3>
+                    <p class="service-description">
+I design emails that look great and match the brand identity perfectly. Every layout is built in Figma with a focus on visual appeal, clarity, and impact. From welcome emails to product recommendations and reminders, each design is optimized to grab attention fast and guide the reader toward action.                    </p>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 5L35 12.5V27.5L20 35L5 27.5V12.5L20 5Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M20 5V20M20 20L35 12.5M20 20L5 12.5M20 20V35M35 12.5V27.5L20 35M5 12.5V27.5L20 35" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Web design (conversion-focused)</h3>
+                    <p class="service-description">
+                        I design clean, modern websites and landing pages focused on growth — whether you need a business site, a personal brand site, a funnel, or a booking page. Everything is built with clarity, UX, and results in mind.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Why Work With Me Section -->
+    <section class="why-work">
+        <div class="why-work-container">
+            <div class="why-work-header">
+                <h2 class="why-work-title">Why work with me</h2>
+                <p class="why-work-subtitle">
+                    I don't just build things. I build systems that move the needle — with a clear focus on conversions, retention, and long-term growth.
+                </p>
+            </div>
+            
+            <div class="why-work-grid">
+                <!-- Feature Card 1 -->
+                <div class="why-work-card">
+                    <div class="why-work-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 10L25 10L30 15L30 30L10 30L10 15L15 10Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M15 10V15H30" stroke="currentColor" stroke-width="2"/>
+                            <path d="M18 20L22 24L28 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="why-work-card-title">Growth-driven approach</h3>
+                    <p class="why-work-card-description">
+                        I don't just design. I build systems that drive revenue — with a clear focus on conversions, retention, and long-term brand growth.
+                    </p>
+                </div>
+                
+                <!-- Feature Card 2 -->
+                <div class="why-work-card">
+                    <div class="why-work-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="12" width="24" height="18" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M8 12L20 20L32 12" stroke="currentColor" stroke-width="2"/>
+                            <rect x="28" y="8" width="8" height="8" rx="1" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="why-work-card-title">Email and website combo advantage</h3>
+                    <p class="why-work-card-description">
+                        Most freelancers only know one skill. I combine web design with email systems, giving you a full growth engine instead of isolated pieces.
+                    </p>
+                </div>
+                
+                <!-- Feature Card 3 -->
+                <div class="why-work-card">
+                    <div class="why-work-icon hq-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="8" width="24" height="24" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M14 18H26M14 22H26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <text x="20" y="28" text-anchor="middle" font-size="10" font-weight="bold" fill="currentColor" font-family="Arial, sans-serif">HQ</text>
+                        </svg>
+                    </div>
+                    <h3 class="why-work-card-title">Clean, modern, high-performance work</h3>
+                    <p class="why-work-card-description">
+                        My designs are minimal, bold, and built to convert. Everything is optimized for clarity, speed, and user experience.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="why-work-cta">
+                <a href="#contact" class="why-work-btn">Work With Me</a>
+                <a href="#services" class="why-work-link">View Services ></a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Recent Work Section -->
+    <section class="recent-work" id="portfolio">
+        <div class="recent-work-container">
+            <div class="recent-work-header">
+                <h2 class="recent-work-title">Recent work</h2>
+                <p class="recent-work-subtitle">
+                    Here's a look at the websites, landing pages, and email systems I've built.
+                </p>
+            </div>
+            
+            <div class="recent-work-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/portfolio assets/Email Design and Web Design/Email Design.png" alt="Funnel Build - Website + Email" class="project-image-img">
+                    </div>
+                    <h3 class="project-title">Funnel Build - Website + Email</h3>
+                    <p class="project-description">
+Designed and developed a complete conversion-focused system, including a high-performing website and a fully optimized email flow. The project focused on improving user experience, building trust, and driving consistent revenue through strategic design and automation.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Web design</span>
+                        <span class="project-tag">Email automation</span>
+                        <span class="project-tag">Conversion optimization</span>
+                    </div>
+                    <a href="project-ecommerce-funnel.html" class="project-link">View project ></a>
+                </div>
+                
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/portfolio assets/Service Business Site/aivitra.png" alt="Service business site" class="project-image-img">
+                    </div>
+                    <h3 class="project-title">Conversion-Focused Service Website</h3>
+                    <p class="project-description">
+Designed a clean, modern website for a service-based business with a strong focus on clarity, trust, and conversions. The layout guides visitors toward booking a call or submitting a request, resulting in higher-quality leads and a smoother user experience.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Web design</span>
+                        <span class="project-tag">UX optimization</span>
+                        <span class="project-tag">Lead generation</span>
+                    </div>
+                    <a href="project-service-business.html" class="project-link">View project ></a>
+                </div>
+                
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/portfolio assets/Welcome Flow/welcomeemail.png" alt="Retention campaign" class="project-image-img">
+                    </div>
+                    <h3 class="project-title">Welcome Email Flow</h3>
+                    <p class="project-description">
+                        Designed a clean, high-converting welcome email flow in Figma, focused on building trust, boosting first-time engagement, and guiding new subscribers toward their first purchase.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">Email design (Figma)</span>
+                        <span class="project-tag">Welcome flow strategy</span>
+                        <span class="project-tag">UX copywriting</span>
+                    </div>
+                    <a href="project-retention-campaign.html" class="project-link">View project ></a>
+                </div>
+            </div>
+            
+            <div class="recent-work-cta">
+                <a href="#contact" class="recent-work-btn">Let's work together</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Me Section -->
+    <section class="about-me" id="about">
+        <div class="about-me-container">
+            <!-- Left Column: Text Content -->
+            <div class="about-me-left">
+                <h2 class="about-me-title">About me</h2>
+                <p class="about-me-description">
+                    I'm a web designer and email automation specialist focused on helping businesses grow faster with clean, conversion-driven systems. My goal is simple: build digital assets that actually make you money, not just look good.
+                </p>
+                
+                <div class="about-me-sections">
+                    <div class="about-me-subsection">
+                        <h3 class="about-me-subtitle">Design approach</h3>
+                        <p class="about-me-subtext">
+                            Clean, modern, and built for results with every pixel intentional.
+                        </p>
+                    </div>
+                    
+                    <div class="about-me-subsection">
+                        <h3 class="about-me-subtitle">Technical expertise</h3>
+                        <p class="about-me-subtext">
+                            Proficient in Klaviyo, Web Development, Html,Css,Js and Shopify platforms.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="about-me-cta">
+                    <a href="#contact" class="about-me-btn">Work with me</a>
+                </div>
+            </div>
+            
+            <!-- Right Column: Image -->
+            <div class="about-me-right">
+                <div class="about-me-image">
+                    <img src="assets/Me.png" alt="About me" class="about-me-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <!-- Email Column -->
+            <div class="contact-column">
+                <div class="contact-icon">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="6" y="10" width="28" height="20" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <path d="M6 12L20 22L34 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3 class="contact-title">Email</h3>
+                <p class="contact-description">Reach out directly</p>
+                <a href="mailto:hello@premiumgrowthstudio.com" class="contact-link">scalewithamir@gmail.com</a>
+            </div>
+            
+            <!-- Phone Column -->
+            <div class="contact-column">
+                <div class="contact-icon">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M28 30C28 32.2091 26.2091 34 24 34H16C13.7909 34 12 32.2091 12 30V10C12 7.79086 13.7909 6 16 6H24C26.2091 6 28 7.79086 28 10V30Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <path d="M18 8H22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="20" cy="26" r="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+                <h3 class="contact-title">Phone</h3>
+                <p class="contact-description">Available for Quick Chat</p>
+                <a href="https://wa.me/447470103573" class="contact-link" target="_blank" rel="noopener noreferrer">+44 7470103573</a>
+            </div>
+            
+            <!-- Office Column -->
+            <div class="contact-column">
+                <div class="contact-icon">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 10C15.5817 10 12 13.5817 12 18C12 24 20 30 20 30C20 30 28 24 28 18C28 13.5817 24.4183 10 20 10Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <circle cx="20" cy="18" r="3" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+                <h3 class="contact-title">Office</h3>
+                <p class="contact-description">Based in UK, London </p>
+                <a href="#" class="contact-link">remote availability</a>
+            </div>
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
